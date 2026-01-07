@@ -1,0 +1,22 @@
+# 忽略任意位置的 .Rproj.user 目录
+**/.Rproj.user/
+
+# 忽略任意位置的 .Rhistory 文件
+**/.Rhistory
+
+# 忽略任意位置的 .RData 文件
+**/.RData
+
+# 忽略任意位置的 .Ruserdata 文件
+**/.Ruserdata
+
+# 忽略任意位置的 .DS_Store 文件
+**/.DS_Store
+
+# 忽略任意子文件夹中的 load 文件夹及其所有内容
+**/load/
+
+# 忽略任意子文件夹中的 ml_res 文件夹及其所有内容
+**/ml_res/
+
+.Rproj.user
